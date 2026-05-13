@@ -1,0 +1,105 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Jacob",
+      "surname": "Jones",
+      "email": "jackson.graham@example.com",
+      "city": "Dushanbe",
+      "status": "Inactive",
+      "phone": "88888 0090",
+      "image": "/users/user1.png"
+    },
+    {
+      "id": "2",
+      "name": "Jenny",
+      "surname": "Wilson",
+      "email": "jessica.hanson@example.com",
+      "city": "Kulob",
+      "status": "Inactive",
+      "phone": "88888 0090",
+      "image": "/users/user2.png"
+    },
+    {
+      "id": "3",
+      "name": "Guy",
+      "surname": "Hawkins",
+      "email": "bill.sanders@example.com",
+      "city": "Dushanbe",
+      "status": "Inactive",
+      "phone": "88888 0090",
+      "image": "/users/user3.png"
+    },
+    {
+      "id": "4",
+      "name": "Cody",
+      "surname": "Fisher",
+      "email": "michael.mitc@example.com",
+      "city": "Bokhtar",
+      "status": "Active",
+      "phone": "88888 0090",
+      "image": "/users/user4.png"
+    },
+    {
+      "id": "5",
+      "name": "Esther",
+      "surname": "Howard",
+      "email": "felicia.reid@example.com",
+      "city": "Dushanbe",
+      "status": "Active",
+      "phone": "88888 0090",
+      "image": "/users/user5.png"
+    },
+    {
+      "id": "6",
+      "name": "Kristin",
+      "surname": "Watson",
+      "email": "kenzi.lawson@example.com",
+      "city": "Khujand",
+      "status": "Active",
+      "phone": "88888 0090",
+      "image": "/users/user6.png"
+    },
+    {
+      "id": "7",
+      "name": "Dianne",
+      "surname": "Russell",
+      "email": "deanna.curtis@example.com",
+      "city": "Dushanbe",
+      "status": "Inactive",
+      "phone": "88888 0090",
+      "image": "/users/user7.png"
+    },
+    {
+      "id": "8",
+      "name": "Ronald",
+      "surname": "Richards",
+      "email": "tim.jennings@example.com",
+      "city": "Hisor",
+      "status": "Active",
+      "phone": "88888 0090",
+      "image": "/users/user8.png"
+    },
+    {
+      "name": "Alex Jo",
+      "surname": "Inactive",
+      "email": "gddd597@gmail.com",
+      "city": "Dushanbe",
+      "status": "Active",
+      "phone": "+78787878788",
+      "image": "",
+      "id": "jxYxjo7PA0A"
+    },
+    {
+      "name": "Vegetaaaaaaaaaaaaaaaaa",
+      "surname": " ",
+      "email": "gddd597@gmail.com",
+      "city": "New Yokohama",
+      "status": "Active",
+      "phone": "+78787878789",
+      "image": "https://i.pinimg.com/1200x/e5/95/e5/e595e58c41f2b455af59bcdc54aa86d8.jpg",
+      "id": "ob2ipTGyfhA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
