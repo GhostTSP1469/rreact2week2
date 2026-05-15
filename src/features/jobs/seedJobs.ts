@@ -1,0 +1,80 @@
+import type { Job } from './types'
+
+const commonDescription =
+  'Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.'
+
+const commonCriteria =
+  'Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.'
+
+export const seedJobs: Job[] = [
+  {
+    id: 'job-1',
+    title: 'C# Developer',
+    category: 'Backend',
+    level: 'Junior',
+    location: 'India',
+    phoneNumber: '558700900',
+    application: 'Prabodhan F',
+    closingDate: '2023-11-29',
+    description: commonDescription,
+    essentialCriteria: commonCriteria,
+    desirableCriteria: commonCriteria,
+    benefits: 'Friendly team, stable schedule, and professional growth.',
+  },
+  {
+    id: 'job-2',
+    title: 'Javascript developer',
+    category: 'Frontend',
+    level: 'Middle',
+    location: 'Kansas',
+    phoneNumber: '558700900',
+    application: 'Xin Yue',
+    closingDate: '2023-10-19',
+    description: commonDescription,
+    essentialCriteria: commonCriteria,
+    desirableCriteria: commonCriteria,
+    benefits: 'Modern stack, mentoring, and flexible working hours.',
+  },
+  {
+    id: 'job-3',
+    title: 'Senior Frontend Developer',
+    category: 'Frontend',
+    level: 'Full-stack',
+    location: 'California',
+    phoneNumber: '558700900',
+    application: 'Lloyd J',
+    closingDate: '2023-12-18',
+    description: commonDescription,
+    essentialCriteria: commonCriteria,
+    desirableCriteria: commonCriteria,
+    benefits: 'Interesting product work and strong engineering culture.',
+  },
+  {
+    id: 'job-4',
+    title: 'Backend Engineer',
+    category: 'Backend',
+    level: 'Senior',
+    location: 'London',
+    phoneNumber: '558700900',
+    application: 'Ceiran Mayo',
+    closingDate: '2023-09-21',
+    description: commonDescription,
+    essentialCriteria: commonCriteria,
+    desirableCriteria: commonCriteria,
+    benefits: 'Clean architecture, code reviews, and stable roadmap.',
+  },
+  {
+    id: 'job-5',
+    title: 'React developer',
+    category: 'Frontend',
+    level: 'Middle',
+    location: 'Rio de Janeiro',
+    phoneNumber: '558700900',
+    application: 'Thumbiko J',
+    closingDate: '2023-09-30',
+    description: commonDescription,
+    essentialCriteria: commonCriteria,
+    desirableCriteria: commonCriteria,
+    benefits: 'Frontend-focused work, design system, and team support.',
+  },
+]
